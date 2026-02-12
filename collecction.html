@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Collection</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+	margin:0;
+	font-family:'Titillium Web',sans-serif;
+	background:#f6f5f2;
+	color:#111;
+}
+
+/* ================= HEADER ================= */
+header{
+	padding:55px;
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+	background:#1a1a1a;
+	border-bottom:3px solid #c7a17a;
+}
+
+header img{
+	width:130px;
+}
+
+nav ul li{
+	display:inline-block;
+	margin:0 6px;
+}
+
+nav ul li a{
+	color:#fff;
+	text-decoration:none;
+	font-size:15px;
+	letter-spacing:2px;
+	padding:14px 26px;
+	border:2px solid #c7a17a;
+	border-radius:6px;
+	transition:0.3s;
+}
+
+nav ul li a:hover{
+	background:#c7a17a;
+	color:#111;
+}
+
+/* ================= COLLECTION ================= */
+.collection-wrapper{
+	max-width:1100px;
+	margin:120px auto;
+	padding:0 20px;
+}
+
+.collection-title{
+	text-align:center;
+	margin-bottom:80px;
+}
+
+.collection-title h1{
+	font-size:48px;
+	letter-spacing:4px;
+	text-transform:uppercase;
+	margin-bottom:20px;
+}
+
+.collection-title p{
+	font-size:18px;
+	color:#555;
+}
+
+/* grid instead of slider */
+.collection-grid{
+	display:grid;
+	grid-template-columns:repeat(2,1fr);
+	gap:80px 60px;
+}
+
+.collection-item img{
+	width:100%;
+	height:420px;
+	object-fit:cover;
+	border-radius:10px;
+	margin-bottom:25px;
+}
+
+.collection-item h3{
+	font-size:22px;
+	letter-spacing:3px;
+	text-transform:uppercase;
+	margin-bottom:10px;
+}
+
+.collection-item span{
+	font-size:14px;
+	letter-spacing:2px;
+	color:#777;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:900px){
+	.collection-grid{
+		grid-template-columns:1fr;
+		gap:60px;
+	}
+
+	.collection-title h1{
+		font-size:34px;
+	}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+	<img src="1.jpg">
+	<nav>
+		<ul>
+			<li><a href="home.html">HOME</a></li>
+			<li><a href="about.html">ABOUT</a></li>
+			<li><a href="collecction.html">COLLECTION</a></li>
+			<li><a href="contact.html">CONTACT</a></li>
+		</ul>
+	</nav>
+</header>
+
+<div class="collection-wrapper">
+
+	<div class="collection-title">
+		<h1>Collection</h1>
+		<p>Essential pieces shaped by modern identity and timeless design.</p>
+	</div>
+
+	<div class="collection-grid">
+
+		<div class="collection-item">
+			<img src="1.jpg">
+			<h3>Essentials</h3>
+			<span>Clean silhouettes · Premium fabric</span>
+		</div>
+
+		<div class="collection-item">
+			<img src="2.jpg">
+			<h3>Modern Form</h3>
+			<span>Structured design · Contemporary fit</span>
+		</div>
+
+		<div class="collection-item">
+			<img src="3.jpg">
+			<h3>Urban Identity</h3>
+			<span>Movement · Culture · Confidence</span>
+		</div>
+
+		<div class="collection-item">
+			<img src="4.jpg">
+			<h3>Signature Pieces</h3>
+			<span>Designed beyond seasons</span>
+		</div>
+
+	</div>
+
+</div>
+
+</body>
+</html>

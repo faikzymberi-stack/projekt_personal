@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+	margin:0;
+	background:#111;
+	color:#f6f5f2;
+	font-family:'Titillium Web',sans-serif;
+}
+
+/* ================= HEADER ================= */
+header{
+	padding:55px;
+	display:flex;
+	justify-content:space-around;
+	align-items:center;
+	background:#1a1a1a;
+	border-bottom:3px solid #c7a17a;
+}
+
+header img{
+	width:130px;
+}
+
+nav ul li{
+	display:inline-block;
+	margin:0 6px;
+}
+
+nav ul li a{
+	color:#fff;
+	text-decoration:none;
+	font-size:15px;
+	letter-spacing:2px;
+	padding:14px 26px;
+	border:2px solid #c7a17a;
+	border-radius:6px;
+	transition:0.3s;
+}
+
+nav ul li a:hover{
+	background:#c7a17a;
+	color:#111;
+}
+
+/* ================= CONTACT ================= */
+.contact-wrapper{
+	max-width:1000px;
+	margin:140px auto;
+	padding:0 20px;
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+}
+
+.contact-wrapper h1{
+	font-size:60px;
+	letter-spacing:6px;
+	text-transform:uppercase;
+	margin-bottom:20px;
+}
+
+.contact-wrapper p{
+	font-size:20px;
+	color:#aaa;
+	margin-bottom:80px;
+	max-width:600px;
+	text-align:center;
+}
+
+form{
+	width:100%;
+	max-width:700px;
+}
+
+input, textarea{
+	width:100%;
+	padding:22px;
+	margin-bottom:25px;
+	background:#1c1c1c;
+	border:2px solid #333;
+	color:#fff;
+	font-size:16px;
+	letter-spacing:1px;
+}
+
+textarea{
+	min-height:180px;
+	resize:none;
+}
+
+button{
+	background:#c7a17a;
+	border:none;
+	padding:20px 70px;
+	font-size:16px;
+	letter-spacing:3px;
+	text-transform:uppercase;
+	cursor:pointer;
+	transition:0.3s;
+}
+
+button:hover{
+	background:#b08c63;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+	.contact-wrapper h1{
+		font-size:40px;
+	}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+	<img src="1.jpg">
+	<nav>
+		<ul>
+			<li><a href="home.html">HOME</a></li>
+			<li><a href="about.html">ABOUT</a></li>
+			<li><a href="collecction.html">COLLECTION</a></li>
+			<li><a href="contact.html">CONTACT</a></li>
+		</ul>
+	</nav>
+</header>
+
+<div class="contact-wrapper">
+	<h1>Contact</h1>
+	<p>
+	Have a question, collaboration idea, or just want to say hello?
+	We’d love to hear from you.
+	</p>
+
+	<form>
+		<input type="text" placeholder="Your Name">
+		<input type="email" placeholder="Your Email">
+		<textarea placeholder="Your Message"></textarea>
+		<button>Send Message</button>
+	</form>
+</div>
+
+</body>
+</html>
